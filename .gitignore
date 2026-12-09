@@ -73,3 +73,9 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+/My project/Library/Artifacts
+/My project/Library/ShaderCache
+/My project/Library/Bee
+/My project/Library/BurstCache
+/My project/Library/PackageCache
+/My project/Library

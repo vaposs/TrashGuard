@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "name": "Input",
+    "maps": [
+        {
+            "name": "InputSystem",
+            "id": "82635e2b-a38f-4c58-8d5b-b3f323afbf6e",
+            "actions": [
+                {
+                    "name": "LeftMouseButton",
+                    "type": "Button",
+                    "id": "31aff900-5730-4a13-96d3-189635072e39",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "RightMouseButton",
+                    "type": "Button",
+                    "id": "28bbd616-44a6-4e8e-88fc-d5ac68dbdac1",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "49493dcd-af9a-4ee8-9a5f-3aa359bb4d02",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "LeftMouseButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4d4d7e3a-ea19-4b7c-9618-a87df6bcb559",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightMouseButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
